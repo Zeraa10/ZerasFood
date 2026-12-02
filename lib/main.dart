@@ -8,15 +8,15 @@ import 'package:provider/provider.dart';
 
 // Pantallas (UI)
 import 'package:zerasfood/features/auth/presentation/screens/welcome_screen.dart';
-import 'package:zerasfood/features/auth/presentation/screens/LoginScreen.dart';
-import 'package:zerasfood/features/auth/presentation/screens/registerscreen.dart';
-import 'package:zerasfood/features/dashboard/presentation/screens/dashboardscreen.dart';
-import 'package:zerasfood/features/transaction/presentation/screens/addtransactionscreen.dart';
-import 'package:zerasfood/features/stats/presentation/screens/statsscreen.dart';
-import 'package:zerasfood/features/settings/presentation/screens/settingscreen.dart';
+import 'package:zerasfood/features/auth/presentation/screens/login_screen.dart';
+import 'package:zerasfood/features/auth/presentation/screens/register_screen.dart';
+import 'package:zerasfood/features/dashboard/presentation/screens/dashboard_screen.dart';
+import 'package:zerasfood/features/transaction/presentation/screens/add_transaction_screen.dart';
+import 'package:zerasfood/features/stats/presentation/screens/stats_screen.dart';
+import 'package:zerasfood/features/settings/presentation/screens/setting_screen.dart';
 import 'package:zerasfood/features/account/presentation/screens/account_screen.dart';
-import 'package:zerasfood/features/categoria/presentation/screens/categoriesscreen.dart';
-import 'package:zerasfood/features/settings/presentation/screens/helpscreen.dart';
+import 'package:zerasfood/features/categoria/presentation/screens/categories_screen.dart';
+import 'package:zerasfood/features/settings/presentation/screens/help_screen.dart';
 import 'package:zerasfood/features/ingreso/presentation/screens/edit_ingreso_screen.dart';
 import 'package:zerasfood/features/gasto/presentation/screens/edit_gasto_screen.dart';
 
